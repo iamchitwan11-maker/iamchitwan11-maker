@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Chitwan%20Kashyap&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Hotel%20IT%20%7C%20Web%20%26%20AI%20Tools&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Chitwan%20Kashyap&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Hotel%20IT%20%7C%20Web%20and%20AI%20Tools&descAlignY=58&descSize=16" width="100%"/>
 
 <a href="https://github.com/iamchitwan11-maker">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=2C9CDB&center=true&vCenter=true&width=650&lines=IT+Manager+in+Hospitality;Hotel+IT+Troubleshooting+Expert;Wi-Fi+%7C+Networks+%7C+Systems;Building+Web+%26+AI+Tools;Full-Stack+Developer+in+Progress" alt="Typing animation" />
